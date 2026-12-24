@@ -1,186 +1,131 @@
 # 🍽️ TASTY RECIPES
-### Discover • Cook • Enjoy
 
-<p align="center">
-  A modern and responsive recipe management website built with PHP, MySQL, Bootstrap, HTML, and CSS.
-</p>
+\<h3 align="center">Discover • Cook • Enjoy\</h3>
+
+\<p align="center">   A modern Recipe Management System built with PHP & MySQL. \</p>
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/PHP-8.0+-777BB4?style=for-the-badge&logo=php&logoColor=white](https://img.shields.io/badge/PHP-8.0+-777BB4?style=for-the-badge\&logo=php\&logoColor=white)">   \<img src="[https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)">   \<img src="[https://img.shields.io/badge/Bootstrap-5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white](https://img.shields.io/badge/Bootstrap-5-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)">   \<img src="[https://img.shields.io/badge/Status-Completed-success?style=for-the-badge](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)"> \</p>
 
 ---
 
-## 🌟 About The Project
+## 📖 About The Project
 
-**TASTY RECIPES** is a dynamic food and recipe website designed to help users discover delicious recipes, explore different food categories, and view detailed cooking instructions.
+TASTY RECIPES is a dynamic and responsive food website that allows users to explore delicious recipes, browse food categories, and discover cooking instructions.
 
-The project also includes a powerful Admin Dashboard that allows administrators to manage recipes and categories through an easy-to-use interface.
+It also provides a secure Admin Dashboard to manage recipes and categories efficiently.
 
-## ✨ Features
+## ✨ Main Features
 
-### 👨‍🍳 Public Website
-- Modern and responsive homepage.
-- Browse recipes by category.
-- View detailed recipe information.
-- Display ingredients and cooking instructions.
-- Responsive design for different screen sizes.
+| Feature            | Description                       |
+| :----------------- | :-------------------------------- |
+| 🏠 Homepage        | Modern and attractive homepage    |
+| 🍕 Categories      | Browse recipes by category        |
+| 📖 Recipe Details  | View ingredients and instructions |
+| 🔐 Authentication  | Secure admin login system         |
+| 📊 Dashboard       | Manage website content            |
+| ➕ Add Recipes      | Create new recipes                |
+| ✏️ Edit Recipes    | Update existing recipes           |
+| 🗑️ Delete Recipes | Remove recipes                    |
+| 📱 Responsive      | Mobile-friendly interface         |
 
-### 🔐 Admin Dashboard
-- Secure admin login and logout.
-- Admin dashboard.
-- Add, edit, and delete recipes.
-- Add and delete categories.
-- Session-based authentication.
-- Secure password hashing and verification.
+## 🛠️ Built With
 
-### 🛡️ Security
-- PDO prepared statements.
-- Password hashing using `password_hash()`.
-- Password verification using `password_verify()`.
-- Session regeneration after login.
-- Database operations using PDO.
-
-## 🛠️ Technologies Used
-
-| Technology | Purpose |
-|---|---|
-| HTML5 | Website Structure |
-| CSS3 | Styling |
-| Bootstrap | Responsive Design |
-| PHP | Backend Development |
-| MySQL | Database Management |
-| PDO | Secure Database Operations |
-| JavaScript | Interactive Elements |
-
-## 📸 Project Screenshots
-
-Add your project screenshots here:
-
-### 🏠 Homepage
-`![Homepage](screenshots/homepage.png)`
-
-### 🍕 Recipes Page
-`![Recipes](screenshots/recipes.png)`
-
-### 🔑 Admin Login
-`![Admin Login](screenshots/admin-login.png)`
-
-### 📊 Admin Dashboard
-`![Admin Dashboard](screenshots/dashboard.png)`
-
-## ⚙️ Installation & Setup
-
-Follow these steps to run the project locally.
-
-### 1. Requirements
-- XAMPP
+- HTML5
+- CSS3
+- Bootstrap 5
+- JavaScript
 - PHP
 - MySQL
-- Web Browser
+- PDO
 
-### 2. Clone the Repository
+## 📸 Screenshots
+
+### 🏠 Homepage
+
+
+
+### 🔐 Admin Login
+
+
+
+### 📊 Admin Dashboard
+
+
+
+## ⚙️ Installation
+
+**1. Clone the repository**
 
 ```bash
 git clone YOUR_GITHUB_REPOSITORY_URL
 ```
 
-### 3. Move Project Files
+**2. Move the project**
 
-Move the project folder into:
+Place the project inside:
 
 ```text
 C:\xampp\htdocs\
 ```
 
-### 4. Import Database
+**3. Start XAMPP**
 
-1. Start Apache and MySQL from XAMPP.
-2. Open phpMyAdmin:
+Start Apache and MySQL.
 
-   http://localhost/phpmyadmin
+**4. Import Database**
 
-3. Import the `database.sql` file.
-4. Make sure the database is imported successfully.
+- Open [http://localhost/phpmyadmin](http://localhost/phpmyadmin)
+- Import `database.sql`.
 
-### 5. Run The Project
-
-Open the website:
+**5. Run the website**
 
 ```text
 http://localhost/G3-Restarant-SohaibElgezawy/
 ```
 
-## 🔑 Admin Login
+## 🔑 Admin Access
 
-Access the admin panel:
+Admin Panel:
 
 ```text
 http://localhost/G3-Restarant-SohaibElgezawy/admin/login.php
 ```
 
-**Initial Credentials:**
+| Credential | Value        |
+| :--------- | :----------- |
+| Username   | admin        |
+| Password   | ChangeMe123! |
 
-| Field | Value |
-|---|---|
-| Username | `admin` |
-| Password | `ChangeMe123!` |
+> ⚠️ Change the initial password before deploying the project publicly.
 
-> ⚠️ Security Note: Change the default admin password after your first login.
+## 🔒 Security
 
-## 📁 Project Structure
-
-```text
-TASTY-RECIPES/
-│
-├── admin/
-│   ├── login.php
-│   ├── index.php
-│   ├── recipes/
-│   └── categories/
-│
-├── config/
-│   ├── database.php
-│   └── helpers.php
-│
-├── css/
-├── js/
-├── images/
-│
-├── index.php
-├── category.php
-├── recipe.php
-├── database.sql
-└── README.md
-```
-
-*Note: The structure above is a general overview; adjust it to match your actual project files.*
-
-## 🎯 Project Goals
-
-- Build a dynamic recipe website.
-- Practice PHP and MySQL integration.
-- Apply CRUD operations.
-- Understand secure authentication.
-- Build a responsive user interface.
-- Improve backend development skills.
+- PDO Prepared Statements.
+- Password Hashing.
+- Password Verification.
+- Session Regeneration.
+- Session-Based Authentication.
 
 ## 🚀 Future Improvements
 
-- User registration and login.
-- Recipe search functionality.
-- Favorite recipes system.
-- User ratings and reviews.
-- Advanced filtering options.
+- User Registration & Login.
+- Search Recipes.
+- Favorite Recipes.
+- Ratings & Reviews.
+- Advanced Recipe Filtering.
+
+---
 
 ## 👨‍💻 Developer
 
 **Sohaib Elgezawy**
 
-Web Development Student | PHP & MySQL Developer
+Web Development | PHP & MySQL
 
----
+\<p align="center">
+&#x20; \<b>⭐ If you like this project, give it a star!\</b>
+\</p>
 
-<p align="center">
-  ⭐ If you like this project, don't forget to give it a star!
-</p>
-
-<p align="center">
-  Made with ❤️ and passion for cooking.
-</p>
+\<p align="center">
+&#x20; Made with ❤️
+\</p>
