@@ -1,0 +1,237 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap");
+:root {
+  --orange: #f0783c;
+  --dark: #24252b;
+  --muted: #777b84;
+  --cream: #fff8f2;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: "DM Sans", sans-serif;
+  color: var(--dark);
+  background: #fff;
+}
+h1,
+h2,
+h3,
+.display-heading {
+  font-family: "Playfair Display", serif;
+}
+.brand-mark {
+  display: inline-grid;
+  place-items: center;
+  background: var(--orange);
+  color: white;
+  width: 34px;
+  height: 34px;
+  border-radius: 11px;
+  margin-right: 5px;
+}
+.text-orange {
+  color: var(--orange) !important;
+}
+.btn-orange {
+  background: var(--orange);
+  color: #fff;
+  border: 1px solid var(--orange);
+  border-radius: 9px;
+  padding: 10px 18px;
+  font-weight: 700;
+}
+.btn-orange:hover {
+  background: #d96028;
+  color: #fff;
+}
+.hero {
+  background:
+    linear-gradient(90deg, rgba(25, 23, 21, 0.78), rgba(25, 23, 21, 0.15)),
+    url("https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1800&q=85")
+      center/cover;
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  color: white;
+  border-radius: 0 0 28px 28px;
+}
+.hero-content {
+  max-width: 620px;
+  padding: 70px 0;
+}
+.eyebrow {
+  color: #ffb18a;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 800;
+  font-size: 0.78rem;
+}
+.hero h1 {
+  font-size: clamp(2.7rem, 6vw, 4.8rem);
+  line-height: 1.08;
+}
+.hero p {
+  color: #f3e9e3;
+  font-size: 1.1rem;
+  max-width: 500px;
+}
+.section-space {
+  padding: 70px 0;
+}
+.section-kicker {
+  color: var(--orange);
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+.recipe-card {
+  border: 0;
+  border-radius: 17px;
+  overflow: hidden;
+  box-shadow: 0 8px 28px rgba(30, 30, 30, 0.07);
+  height: 100%;
+  transition: 0.2s;
+}
+.recipe-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 35px rgba(30, 30, 30, 0.12);
+}
+.recipe-card img {
+  height: 220px;
+  object-fit: cover;
+}
+.recipe-card .card-body {
+  padding: 20px;
+}
+.category-pill {
+  display: inline-block;
+  background: #fff0e8;
+  color: #d96028;
+  border-radius: 30px;
+  padding: 6px 11px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.recipe-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.category-box {
+  background: var(--cream);
+  border: 1px solid #f7e8dc;
+  border-radius: 15px;
+  padding: 24px;
+  text-align: center;
+  height: 100%;
+  transition: 0.2s;
+}
+.category-box:hover {
+  border-color: var(--orange);
+  transform: translateY(-3px);
+}
+.page-banner {
+  background: var(--cream);
+  padding: 45px 0;
+}
+.detail-image {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+.content-panel {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 16px;
+  padding: 25px;
+}
+.site-footer {
+  background: #fff8f2;
+  border-top: 1px solid #f3e7df;
+}
+.admin-body {
+  background: #f5f6fa;
+  min-height: 100vh;
+}
+.admin-sidebar {
+  background: #24252b;
+  color: white;
+  min-height: 100vh;
+  width: 250px;
+  flex-shrink: 0;
+  padding: 25px 16px;
+}
+.admin-sidebar a {
+  display: block;
+  color: #c9cbd2;
+  text-decoration: none;
+  padding: 12px 14px;
+  border-radius: 9px;
+  margin: 5px 0;
+}
+.admin-sidebar a:hover,
+.admin-sidebar a.active {
+  background: #3b3c44;
+  color: white;
+}
+.admin-main {
+  flex: 1;
+  min-width: 0;
+  padding: 30px;
+}
+.stat-card,
+.admin-card {
+  background: white;
+  border: 0;
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: 0 5px 20px rgba(30, 30, 30, 0.04);
+}
+.stat-number {
+  font-size: 2rem;
+  font-weight: 800;
+}
+.table thead th {
+  color: #777;
+  font-size: 0.82rem;
+  font-weight: 700;
+  border-bottom: 1px solid #eee;
+}
+.form-control,
+.form-select {
+  padding: 11px 13px;
+  border-radius: 9px;
+}
+.login-wrap {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fff1e8, #f7f7fb);
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+.login-card {
+  width: min(440px, 100%);
+  background: white;
+  padding: 36px;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px #33251b18;
+}
+@media (max-width: 767px) {
+  .hero {
+    min-height: 430px;
+  }
+  .admin-sidebar {
+    width: 100%;
+    min-height: auto;
+  }
+  .admin-layout {
+    display: block !important;
+  }
+  .admin-main {
+    padding: 18px;
+  }
+  .detail-image {
+    height: 280px;
+  }
+}
